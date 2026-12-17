@@ -1,0 +1,6 @@
+{
+  "name": "विराज ज्ञान और कला ऐप",
+  "description": "निर्माता: विराज कुमार — पढ़ाई, बदल-बदल कर आने वाली प्रश्नोत्तरी, रंगोली व ड्राइंग स्टूडियो और Google Gemini AI सहायक।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
